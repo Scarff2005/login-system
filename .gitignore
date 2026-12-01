@@ -1,0 +1,34 @@
+## Build output
+[Bb]in/
+[Oo]bj/
+[Pp]ublish/
+*.dll
+*.exe
+*.pdb
+
+## Visual Studio cache and user settings
+.vs/
+*.user
+*.suo
+*.userprefs
+*.rsuser
+
+## Signing keys
+# A .pfx is a private signing key. It never belongs in a public repository.
+*.pfx
+*.snk
+*.key
+*.pem
+
+## Packages and tooling
+packages/
+*.nupkg
+.vsconfig
+
+## OS noise
+Thumbs.db
+desktop.ini
+.DS_Store
+
+## Logs
+*.log
